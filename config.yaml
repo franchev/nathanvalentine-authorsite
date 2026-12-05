@@ -12,7 +12,7 @@ disableKinds:
   - term
 
 params:
-  description: "Author of Liturgy Elephant"
+  description: "Author of the Nate's Church Pals series (Liturgy Elephant & Bobrick's Prayer from Head to Tail). Faith-filled picture books for ages 4–8 that make church and prayer joyful."
 
 menu:
   main:
